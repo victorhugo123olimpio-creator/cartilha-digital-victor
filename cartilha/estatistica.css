@@ -9,7 +9,7 @@
 
 body, html {
     height: 100%;
-    background-color: #2D1650; /* Roxo escuro profundo */
+    background-color: #504616; /* Roxo escuro profundo */
     color: #ffffff;
     font-family: 'Roboto', sans-serif;
     overflow-x: hidden;
@@ -42,7 +42,7 @@ body, html {
     height: 100vh;
     /* Gradiente roxo sobre a imagem do punho */
     background: 
-        linear-gradient(135deg, rgba(45, 22, 80, 0.85) 0%, rgba(30, 10, 50, 0.7) 100%),
+        linear-gradient(135deg, rgba(45, 22, 80, 0.85) 0%, rgba(63, 47, 10, 0.7) 100%),
         url('simbolo.png'); 
     background-size: contain;
     background-position: center;
@@ -59,13 +59,13 @@ body, html {
     font-size: clamp(3.5rem, 15vw, 9rem);
     text-transform: uppercase;
     line-height: 1;
-    text-shadow: 0 10px 30px rgba(0,0,0,0.8);
+    text-shadow: 0 10px 30px rgba(0, 0, 0, 0.8);
     z-index: 11;
 }
 
 .faixa-subtitulo {
     display: inline-block;
-    background-color: rgba(192, 38, 211, 0.9); /* Cor magenta do SVG */
+    background-color: rgba(255, 208, 0, 0.9); /* Cor magenta do SVG */
     padding: 12px 40px;
     transform: rotate(-1.5deg);
     border-radius: 4px;
@@ -123,7 +123,7 @@ body, html {
 }
 
 .aspas-abrir, .aspas-fechar {
-    color: #C026D3;
+    color: #d3a826;
     font-size: 2.5rem;
     position: absolute;
     opacity: 0.6;
@@ -156,7 +156,7 @@ body, html {
     line-height: 1.5;
     margin-bottom: 25px;
     padding-left: 15px;
-    border-left: 4px solid #C026D3;
+    border-left: 4px solid #d3a226;
     text-align: left;
 }
 
@@ -195,14 +195,14 @@ body, html {
     position: absolute;
     bottom: 50px;
     background-color: #ffffff;
-    color: #2d1650;
+    color: #504c16;
     padding: 15px 45px;
     border: none;
     border-radius: 50px;
     font-weight: bold;
     text-transform: uppercase;
     cursor: pointer;
-    box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
     transition: 0.3s;
     z-index: 20;
 }
@@ -230,7 +230,7 @@ body, html {
 
 .btn-voltar:hover, .btn-proximo:hover {
     background-color: #BAA1E6;
-    color: #2D1650;
+    color: #504316;
 }
 
 /* =========================================

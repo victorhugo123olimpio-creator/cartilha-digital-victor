@@ -6,7 +6,7 @@
 }
 
 body {
-    background-color: #2D1650; /* Roxo escuro da imagem */
+    background-color: #505016; /* Roxo escuro da imagem */
     color: #ffffff;
     font-family: 'Roboto', sans-serif;
     min-height: 100vh;
@@ -62,7 +62,7 @@ body {
 }
 
 .aspas-abrir, .aspas-fechar {
-    color: #C026D3; /* Magenta do SVG */
+    color: #d3cd26; /* Magenta do SVG */
     font-size: 2.5rem;
     position: absolute;
     opacity: 0.7;
@@ -107,7 +107,7 @@ body {
 
 .btn-voltar:hover, .btn-proximo:hover {
     background-color: #BAA1E6;
-    color: #2D1650;
+    color: #4e5016;
 }
 
 /* Responsividade */

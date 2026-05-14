@@ -65,7 +65,7 @@ body, html {
 
 .faixa-subtitulo {
     display: inline-block;
-    background-color: rgba(192, 38, 211, 0.9); /* Magenta da onda */
+    background-color: rgba(247, 200, 27, 0.9); /* Magenta da onda */
     padding: 12px 40px;
     transform: rotate(-1.5deg);
     border-radius: 4px;
@@ -123,7 +123,7 @@ body, html {
 }
 
 .aspas-abrir, .aspas-fechar {
-    color: #C026D3;
+    color: #fff048d3;
     font-size: 2.5rem;
     position: absolute;
     opacity: 0.6;
@@ -156,7 +156,7 @@ body, html {
     line-height: 1.5;
     margin-bottom: 25px;
     padding-left: 15px;
-    border-left: 4px solid #C026D3; /* Borda magenta lateral */
+    border-left: 4px solid #d3cc00; /* Borda magenta lateral */
     text-align: left;
 }
 
@@ -199,18 +199,18 @@ body, html {
 }
 
 .btn-voltar, .btn-proximo {
-    color: #BAA1E6;
+    color: #dfba00;
     text-decoration: none;
     font-weight: bold;
-    border: 1px solid #BAA1E6;
+    border: 1px solid #c0d500;
     padding: 10px 25px;
     border-radius: 50px;
     transition: 0.3s;
 }
 
 .btn-voltar:hover, .btn-proximo:hover {
-    background-color: #BAA1E6;
-    color: #2D1650;
+    background-color: #ffd000;
+    color: #af7aff;
 }
 
 /* =========================================

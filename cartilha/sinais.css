@@ -7,7 +7,7 @@
 
 body, html {
     height: 100%;
-    background-color: #2D1650; /* Roxo escuro base */
+    background-color: #504616; /* Roxo escuro base */
     color: #ffffff;
     font-family: 'Roboto', sans-serif;
     overflow-x: hidden; /* Evita barra de rolagem horizontal indesejada */
@@ -35,7 +35,7 @@ body, html {
     height: 100vh;
     /* Imagem do punho centralizada com overlay escuro */
     background: 
-        linear-gradient(135deg, rgba(45, 22, 80, 0.85) 0%, rgba(30, 10, 50, 0.7) 100%),
+        linear-gradient(135deg, rgba(79, 80, 22, 0.85) 0%, rgba(50, 49, 10, 0.7) 100%),
         url('simbolo.png'); 
     background-size: contain;
     background-position: center;
@@ -58,7 +58,7 @@ body, html {
 
 .faixa-subtitulo {
     display: inline-block;
-    background-color: rgba(192, 38, 211, 0.9); /* Magenta do SVG */
+    background-color: rgba(211, 199, 38, 0.9); /* Magenta do SVG */
     padding: 12px 40px;
     transform: rotate(-1.5deg);
     border-radius: 4px;
@@ -115,7 +115,7 @@ body, html {
 }
 
 .aspas-abrir, .aspas-fechar {
-    color: #C026D3;
+    color: #d3b326;
     font-size: 2.5rem;
     position: absolute;
     opacity: 0.6;
@@ -148,7 +148,7 @@ body, html {
     line-height: 1.5;
     margin-bottom: 25px;
     padding-left: 15px;
-    border-left: 4px solid #C026D3;
+    border-left: 4px solid #d3c226;
     text-align: left;
 }
 
@@ -198,7 +198,7 @@ body, html {
 
 .btn-voltar:hover, .btn-proximo:hover {
     background-color: #BAA1E6;
-    color: #2D1650;
+    color: #504d16;
 }
 
 /* 6. ANIMAÇÕES E RESPONSIVIDADE */
